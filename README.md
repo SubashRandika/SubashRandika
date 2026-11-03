@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Subash Rodrigo — Senior Front-End Developer, 13+ years crafting UI. A clay-style isometric developer desk floating among UI components." width="100%">
+  <img src="assets/banner.svg" alt="Subash Rodrigo — Lead Front-End Developer, 13+ years crafting UI. A clay-style isometric developer desk floating among UI components." width="100%">
 </p>
 
 <picture>
@@ -7,7 +7,7 @@
   <img src="assets/headers/about-light.svg" alt="About me" height="64">
 </picture>
 
-I'm a Senior Front-End Developer with **13+ years** of turning complex products into interfaces that feel fast, clear and easy to use. I work mostly in **TypeScript, React, Next.js and Angular**, and lately I've been pushing the browser further with **Three.js, GSAP** and scroll-driven storytelling. I care about scalable, maintainable codebases and about the small details that make a UI feel right.
+I'm a Lead Front-End Developer with **13+ years** of turning complex products into interfaces that feel fast, clear and easy to use. I work mostly in **TypeScript, React, Next.js and Angular**, and lately I've been pushing the browser further with **Three.js, GSAP** and scroll-driven storytelling. I care about scalable, maintainable codebases and about the small details that make a UI feel right.
 
 - 🌍 Based in **Sri Lanka**
 - 🤝 Open to collaborating on **open-source front-end projects**
