@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Subash Rodrigo — Lead Front-End Developer, 13+ years crafting UI. A clay-style isometric developer desk floating among UI components." width="100%">
+  <img src="assets/banner-v2.svg" alt="Subash Rodrigo — Lead Front-End Developer, 13+ years crafting UI. A clay-style isometric developer desk floating among UI components." width="100%">
 </p>
 
 <picture>
