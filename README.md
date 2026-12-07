@@ -60,8 +60,8 @@ I'm a Lead Front-End Developer with **13+ years** of turning complex products in
 </picture>
 
 <p>
-  <a href="https://github.com/SubashRandika"><img src="https://github-readme-stats.vercel.app/api?username=SubashRandika&show_icons=true&count_private=true&hide_border=true&border_radius=20&bg_color=1a1f3a&title_color=22d3ee&text_color=e8e3da&icon_color=ff7a59" alt="Subash Rodrigo's GitHub stats" height="170"></a>
-  <a href="https://github.com/SubashRandika"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SubashRandika&layout=compact&langs_count=8&hide_border=true&border_radius=20&bg_color=1a1f3a&title_color=22d3ee&text_color=e8e3da&hide=apacheconf&custom_title=Top%20Languages" alt="Top languages" height="170"></a>
+  <a href="https://github.com/SubashRandika"><img src="assets/stats/stats.svg" alt="Subash Rodrigo's GitHub stats" height="170"></a>
+  <a href="https://github.com/SubashRandika"><img src="assets/stats/top-langs.svg" alt="Top languages" height="170"></a>
 </p>
 <p>
   <a href="https://github.com/SubashRandika"><img src="https://streak-stats.demolab.com/?user=SubashRandika&hide_border=true&border_radius=20&background=1a1f3a&stroke=2f3760&ring=22d3ee&fire=ff7a59&currStreakNum=fff3e0&currStreakLabel=22d3ee&sideNums=fff3e0&sideLabels=c4cbe0&dates=8f98b8" alt="GitHub contribution streak" height="170"></a>
