@@ -2,19 +2,19 @@
 <rect width="350" height="195" rx="20" fill="#1a1f3a"/>
 <text x="25" y="36" font-size="18" font-weight="600" fill="#22d3ee">Top Languages</text>
 <clipPath id="bar"><rect x="25" y="56" width="300" height="8" rx="4"/></clipPath>
-<g clip-path="url(#bar)"><rect x="25.00" y="56" width="195.67" height="8" fill="#3178c6"/><rect x="220.67" y="56" width="71.13" height="8" fill="#663399"/><rect x="291.80" y="56" width="28.54" height="8" fill="#f1e05a"/><rect x="320.35" y="56" width="2.22" height="8" fill="#e34c26"/><rect x="322.56" y="56" width="1.43" height="8" fill="#b07219"/><rect x="324.00" y="56" width="0.72" height="8" fill="#3572A5"/><rect x="324.72" y="56" width="0.15" height="8" fill="#c6538c"/><rect x="324.87" y="56" width="0.13" height="8" fill="#336790"/></g>
+<g clip-path="url(#bar)"><rect x="25.00" y="56" width="199.51" height="8" fill="#3178c6"/><rect x="224.51" y="56" width="68.51" height="8" fill="#663399"/><rect x="293.02" y="56" width="27.49" height="8" fill="#f1e05a"/><rect x="320.52" y="56" width="2.14" height="8" fill="#e34c26"/><rect x="322.65" y="56" width="1.38" height="8" fill="#b07219"/><rect x="324.04" y="56" width="0.70" height="8" fill="#3572A5"/><rect x="324.73" y="56" width="0.14" height="8" fill="#c6538c"/><rect x="324.87" y="56" width="0.13" height="8" fill="#336790"/></g>
 <circle cx="30" cy="89" r="5" fill="#3178c6"/>
-<text x="42" y="93" font-size="12" fill="#e8e3da">TypeScript 65.22%</text>
+<text x="42" y="93" font-size="12" fill="#e8e3da">TypeScript 66.50%</text>
 <circle cx="185" cy="89" r="5" fill="#663399"/>
-<text x="197" y="93" font-size="12" fill="#e8e3da">CSS 23.71%</text>
+<text x="197" y="93" font-size="12" fill="#e8e3da">CSS 22.84%</text>
 <circle cx="30" cy="114" r="5" fill="#f1e05a"/>
-<text x="42" y="118" font-size="12" fill="#e8e3da">JavaScript 9.51%</text>
+<text x="42" y="118" font-size="12" fill="#e8e3da">JavaScript 9.16%</text>
 <circle cx="185" cy="114" r="5" fill="#e34c26"/>
-<text x="197" y="118" font-size="12" fill="#e8e3da">HTML 0.74%</text>
+<text x="197" y="118" font-size="12" fill="#e8e3da">HTML 0.71%</text>
 <circle cx="30" cy="139" r="5" fill="#b07219"/>
-<text x="42" y="143" font-size="12" fill="#e8e3da">Java 0.48%</text>
+<text x="42" y="143" font-size="12" fill="#e8e3da">Java 0.46%</text>
 <circle cx="185" cy="139" r="5" fill="#3572A5"/>
-<text x="197" y="143" font-size="12" fill="#e8e3da">Python 0.24%</text>
+<text x="197" y="143" font-size="12" fill="#e8e3da">Python 0.23%</text>
 <circle cx="30" cy="164" r="5" fill="#c6538c"/>
 <text x="42" y="168" font-size="12" fill="#e8e3da">SCSS 0.05%</text>
 <circle cx="185" cy="164" r="5" fill="#336790"/>
